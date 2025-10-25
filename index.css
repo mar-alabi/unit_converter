@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  /* margin: 0; */
+}
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  text-align: center;
+}
+h1 {
+  font-size: 1.5rem;
+}
+h3 {
+  color: #ccc1ff;
+}
+.container {
+  margin: 0 auto;
+  max-width: 500px;
+}
+.hero {
+  color: #ffffff;
+  text-align: center;
+  background: #6943fe;
+  padding: 30px;
+}
+#convert-value {
+  border: 1px solid #b295ff;
+  background: #6943fe;
+  color: #ffffff;
+  font-weight: 900;
+  margin: 0 auto;
+  display: block;
+  font-size: 1.5rem;
+}
+
+button {
+  background-color: white;
+  color: #3d3d3d;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+.main {
+  background-color: #1f2937;
+  color: white;
+  padding: 10px;
+}
+.section {
+  background-color: #273549;
+  padding: 5px;
+  margin: 10px;
+  text-align: center;
+}
+.section p {
+  font-size: 0.9rem;
+}
